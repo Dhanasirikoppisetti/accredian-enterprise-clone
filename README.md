@@ -1,45 +1,43 @@
-# Accredian Enterprise Landing Page (Partial Clone)
+# Accredian Enterprise Page (Partial Clone)
 
-Recreation of the **Accredian Enterprise Website** ([https://enterprise.accredian.com/](https://enterprise.accredian.com/)) built using **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, and interactive components.
+A recreation of the **Accredian Enterprise Website** ([https://enterprise.accredian.com/](https://enterprise.accredian.com/)) built using **Next.js 16 (App Router)**, **React.js**, **TypeScript**, and **Tailwind CSS v4**.
 
 ---
 
-## 🚀 Live Links
+## 🚀 Live Project Links
 
-- **Live Demo (Vercel)**: [https://accredian-enterprise-clone-private.vercel.app](https://accredian-enterprise-clone-private.vercel.app)
+- **Live Deployed App (Vercel)**: [https://accredian-enterprise-clone-private.vercel.app/](https://accredian-enterprise-clone-private.vercel.app/)
 - **GitHub Repository**: [https://github.com/Dhanasirikoppisetti/accredian-enterprise-clone](https://github.com/Dhanasirikoppisetti/accredian-enterprise-clone)
-- **Submission Form**: [Google Form Submission Link](https://docs.google.com/forms/d/e/1FAIpQLSeC-GbWRJNCY5ja3nFV8a2G4ChP4Ar_7lMZSmLAtcKRP0oJ2Q/viewform)
 
 ---
 
-## 🎯 Features & Scope Built
+## 🎯 Features & Scope
 
-### 1. Complete Landing Page Sections
-- **Header & Navigation**: Sticky header with logo, navigation anchors, mobile drawer menu, and instant CTA trigger.
-- **Hero Section**: Dynamic gradient hero with badges, corporate stats (45+ Corporate Clients, 95% Completion Rate, 3.5x ROI), and animated LMS velocity mockup card.
-- **University & Enterprise Marquee**: Infinite scrolling logo ticker showcasing partners (IIT Guwahati, IIM Kozhikode, XLRI, SP Jain, E&ICT Academy).
-- **Core Enterprise Solutions Grid**: 4 key offerings (Precision Learning Paths, Skill Gap Diagnostics, Project Sandboxes, Executive Dashboards).
-- **Interactive Program Catalog**: Category tab switching (GenAI & LLMs, Data Science, AI Product Management, Executive Leadership) connected dynamically to `/api/programs`.
-- **Enterprise Features & Ecosystem**: SSO/LMS integrations (Okta, SAML 2.0), 1-on-1 account success, sandbox cloud infrastructure, and co-branded certificates.
-- **ROI & Impact Calculator**: Interactive team size slider calculating estimated annual cost savings and engineering hours saved.
-- **Client Testimonials**: Interactive testimonial carousel with metrics impact cards.
-- **FAQ Accordion**: Expandable Q&A for enterprise L&D leaders.
-- **Footer**: Navigation links, social channels, and sales contact details.
+### 1. Complete Landing Page Structure
+- **Navbar**: Sticky header with custom vector SVG logo, smooth section navigation anchors (`#solutions`, `#programs`, `#why-accredian`, `#roi-metrics`, `#faq`), mobile menu drawer, and "Book Demo" CTA.
+- **Hero Section**: High-impact gradient banner with enterprise statistics (45+ Corporate Clients, 95% Completion Rate, 3.5x ROI), dual action CTAs, and an animated LMS cohort dashboard mockup.
+- **Partner & University Ticker**: Infinite scrolling marquee logo ticker featuring premier academic partners (IIT Guwahati, IIM Kozhikode, XLRI, SP Jain, E&ICT Academy) and corporate clients.
+- **Core Solutions Grid**: 4 cards highlighting Precision Learning Paths, Skill Gap Diagnostics, Project Sandboxes, and Executive ROI Dashboards.
+- **Interactive Program Catalog**: Dynamic category tab filtering (Generative AI & LLMs, Data Science, AI Product Management, Executive Leadership) fetching program data live from `/api/programs`.
+- **Enterprise Features & Ecosystem**: SSO/LMS security integrations (Okta, SAML 2.0), 1-on-1 account management, cloud sandbox infrastructure, and co-branded certificates.
+- **Interactive ROI Calculator**: Real-time team-size slider estimating annual productivity savings and engineering hours saved.
+- **Client Testimonials**: Interactive executive quotes and metrics impact carousel.
+- **FAQ Accordion**: Expandable Q&A section with WCAG ARIA accessibility attributes.
+- **Footer**: Enterprise solutions, top programs, sales contact details, and copyright bar.
 
-### 2. Functional & API Capabilities (Bonus Features Included ⭐)
-- **Lead Capture Modal & Consultation Form**: Popup modal triggered by CTAs across the page.
-- **API Endpoint (`/api/leads`)**: Next.js App Router Route Handler managing lead validation (name, email, phone, company, team size, program) with error handling, latency simulation, and JSON responses.
-- **API Endpoint (`/api/programs`)**: Serves structured enterprise course catalog data with category filtering.
+### 2. Bonus Features ⭐
+- **Lead Capture Form Modal (`LeadFormModal.tsx`)**: Reusable popup modal triggered by CTA buttons across the page. Includes work email regex validation, required field handling, keyboard `ESC` key listener, backdrop overlay click dismiss, and lead confirmation feedback.
+- **Next.js API Routes (`/api/leads`)**: Server-side route handler managing POST lead submissions with field validation, simulated network latency, and JSON storage.
 
 ---
 
 ## 🛠️ Tech Stack
 
 - **Framework**: Next.js 16 (App Router)
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS v4 + Custom Keyframe Animations & Glassmorphism
-- **Icons & Graphics**: Custom SVG iconography
-- **Deployment**: Vercel Ready
+- **Library**: React 19 (Functional Components + Hooks)
+- **Language**: TypeScript (`.tsx` for type-safe JSX)
+- **Styling**: Tailwind CSS v4 + Custom Keyframe Animations (`app/globals.css`)
+- **Deployment**: Vercel
 
 ---
 
@@ -49,11 +47,11 @@ Recreation of the **Accredian Enterprise Website** ([https://enterprise.accredia
 - Node.js 18.x or higher
 - npm / yarn / pnpm
 
-### 2. Installation Steps
+### 2. Installation & Run
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/accredian-enterprise-clone.git
+git clone https://github.com/Dhanasirikoppisetti/accredian-enterprise-clone.git
 
 # Navigate into project directory
 cd accredian-enterprise-clone
@@ -65,15 +63,15 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the live result.
+Open [http://localhost:3000](http://localhost:3000) in your browser to view the application.
 
-### 3. Build & Production Check
+### 3. Production Build & Test
 
 ```bash
-# Compile TypeScript & Next.js production build
+# Test Next.js production build and TypeScript compilation
 npm run build
 
-# Start production server locally
+# Start production build locally
 npm run start
 ```
 
@@ -81,22 +79,30 @@ npm run start
 
 ## 🤖 AI Usage Explanation (Mandatory Section)
 
-### Where AI Assisted Development:
-1. **Content Extraction & Copy Structuring**: Analyzed Accredian Enterprise website copy to extract core enterprise value propositions, program descriptions, partner names, and ROI metrics.
-2. **Architecture & Component Planning**: Generating the modular component structure (`HeroSection`, `ProgramCatalog`, `RoiMetrics`, `LeadFormModal`, `SolutionsSection`).
-3. **Boilerplate API Handlers**: Drafting Next.js App Router route handlers (`/api/leads` and `/api/programs`) with TypeScript type definitions.
+### Where AI Helped:
+1. **Content Extraction & Structuring**: Analyzed the reference website to extract enterprise copy, course curriculums, partner institutions, and ROI metrics into structured JSON objects.
+2. **Boilerplate Component Scaffolding**: Helped generate initial Next.js 16 App Router component templates and TypeScript interfaces (`LeadSubmission`, `ProgramItem`).
+3. **API Route Architecture**: Accelerated setting up initial Next.js route handlers for `/api/leads` and `/api/programs`.
 
-### Manual Refinements & Custom Enhancements:
-1. **Interactive State Logic**: Manually coded custom React hooks for the dynamic ROI team-size slider calculator, category program filters, and modal submission lifecycle states.
-2. **Form Validation & Latency Simulation**: Wrote robust email regex checks and field sanitization in `/api/leads/route.ts` to prevent invalid submissions.
-3. **CSS Keyframe Animations & Glassmorphism**: Fine-tuned `@keyframes marquee`, smooth scroll behavior, and glassmorphic card styling in `app/globals.css`.
-4. **Responsive Mobile Layout**: Tested and adjusted grid layouts for mobile (375px), tablet (768px), and desktop screen sizes.
+### What Was Modified & Engineered Manually:
+1. **Interactive Logic & Custom Hooks**: Manually coded the interactive team-size slider ROI calculator, category program filter switching, and modal open/close lifecycle states.
+2. **Hydration & Edge Case Resolution**: Identified and resolved a React SSR/Client hydration mismatch error caused by `toLocaleString()` by standardizing explicit locale formatting (`toLocaleString("en-US")`).
+3. **UX Polish & WCAG Accessibility**: Added keyboard `ESC` key listeners, backdrop overlay click dismiss, and proper ARIA accessibility attributes (`aria-expanded`, `aria-controls`, `aria-label`) across all interactive components.
+4. **Server Validation & Security**: Enhanced `/api/leads` with work email regex pattern validation, required field sanitization, simulated network latency, and explicit HTTP status codes (201 Created / 400 Bad Request).
+5. **Custom Branding & CSS Animations**: Designed vector SVG logos (`/accredian-logo.svg`) and configured custom `@keyframes marquee` animations, glassmorphic backdrop filters, and dark mode styling in `app/globals.css`.
 
 ---
 
-## 🔮 Future Improvements (With More Time)
+## ⚠️ Challenges Faced & Solutions
 
-1. **Persistent Database Integration**: Connect `/api/leads` to Prisma with PostgreSQL or MongoDB to permanently store enterprise inquiries.
-2. **CRM Integration**: Forward lead submissions directly to HubSpot or Salesforce via Webhooks.
-3. **Interactive Course Syllabus Preview**: Allow users to download/view PDF syllabus previews directly in a modal viewer.
-4. **Admin Dashboard Route**: Create an authenticated `/admin/leads` view for L&D team leads to inspect received enterprise requests.
+1. **React Hydration Mismatch**: Numerical calculations rendered as `4,62,500` on Node.js server (Indian locale) vs `462,500` in browser (US locale), triggering a React hydration error. **Solution**: Enforced `toLocaleString("en-US")` for consistent formatting.
+2. **Tailwind v4 Setup**: Adapting infinite scrolling keyframes and glassmorphic blur utilities to Next.js 16 and Tailwind v4. **Solution**: Configured `@keyframes marquee` and glassmorphism classes directly under `@layer base` in `app/globals.css`.
+
+---
+
+## 🔮 Future Improvements (If Given 1 More Day)
+
+1. **Persistent Database**: Connect `/api/leads` to PostgreSQL (via Prisma) or MongoDB to permanently store enterprise inquiries.
+2. **CRM & Email Webhooks**: Trigger instant email notifications to sales advisors using SendGrid or Resend and sync leads to HubSpot or Salesforce.
+3. **Authenticated Admin Portal**: Build an `/admin/leads` view where account managers can search, filter, and export lead submissions to CSV.
+4. **PDF Syllabus Viewer**: Allow users to preview and download PDF course brochures directly inside an interactive modal.
