@@ -7,7 +7,7 @@ Recreation of the **Accredian Enterprise Website** ([https://enterprise.accredia
 ## 🚀 Live Links
 
 - **Live Demo (Vercel)**: `https://accredian-enterprise-clone.vercel.app` *(Replace with your Vercel deployment URL)*
-- **GitHub Repository**: `https://github.com/your-username/accredian-enterprise-clone` *(Replace with your GitHub repo URL)*
+- **GitHub Repository**: [https://github.com/Dhanasirikoppisetti/accredian-enterprise-clone](https://github.com/Dhanasirikoppisetti/accredian-enterprise-clone)
 - **Submission Form**: [Google Form Submission Link](https://docs.google.com/forms/d/e/1FAIpQLSeC-GbWRJNCY5ja3nFV8a2G4ChP4Ar_7lMZSmLAtcKRP0oJ2Q/viewform)
 
 ---
