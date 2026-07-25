@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" fill="none">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+    <linearGradient id="accentGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Logo Mark Container -->
+  <rect x="4" y="8" width="44" height="44" rx="12" fill="url(#logoGrad)" />
+  
+  <!-- Stylized A Emblem with Graduation Diamond -->
+  <path d="M26 18L37 36H31.5L29 32H23L20.5 36H15L26 18ZM26 23.5L24.2 27.5H27.8L26 23.5Z" fill="white" />
+  <circle cx="34" cy="20" r="3" fill="#60A5FA" />
+
+  <!-- Logotype Text -->
+  <text x="60" y="37" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="24" fill="#FFFFFF" letter-spacing="-0.5">
+    accredian
+  </text>
+
+  <!-- Enterprise Badge -->
+  <rect x="175" y="21" width="58" height="18" rx="9" fill="#2563EB" fill-opacity="0.25" stroke="#3B82F6" stroke-width="1" stroke-opacity="0.4" />
+  <text x="204" y="33" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="9" fill="#93C5FD" text-anchor="middle" letter-spacing="0.8">
+    ENTERPRISE
+  </text>
+</svg>
